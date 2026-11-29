@@ -2656,5 +2656,11 @@
     "poetId": 1946,
     "link": "https://www.aldiwan.net/poem39677.html",
     "error": "page.evaluate: Error: Status code: 524\n    at eval (eval at evaluate (:370:30), <anonymous>:11:19)\n    at async <anonymous>:396:30"
+  },
+  {
+    "poemId": 104273,
+    "poetId": 1957,
+    "link": "https://www.aldiwan.net/poem36099.html",
+    "error": "page.evaluate: Error: Status code: 524\n    at eval (eval at evaluate (:370:30), <anonymous>:11:19)\n    at async <anonymous>:396:30"
   }
 ]
