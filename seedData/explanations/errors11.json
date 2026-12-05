@@ -3862,5 +3862,11 @@
     "poetId": 1961,
     "link": "https://www.aldiwan.net/poem34909.html",
     "error": "page.evaluate: Error: Status code: 500\n    at eval (eval at evaluate (:370:30), <anonymous>:11:19)\n    at async <anonymous>:396:30"
+  },
+  {
+    "poemId": 106041,
+    "poetId": 1966,
+    "link": "https://www.aldiwan.net/poem34508.html",
+    "error": "page.evaluate: Error: Status code: 500\n    at eval (eval at evaluate (:370:30), <anonymous>:11:19)\n    at async <anonymous>:396:30"
   }
 ]
