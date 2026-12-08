@@ -3886,5 +3886,35 @@
     "poetId": 1972,
     "link": "https://www.aldiwan.net/poem31092.html",
     "error": "page.evaluate: Error: Status code: 404\n    at eval (eval at evaluate (:370:30), <anonymous>:11:19)\n    at async <anonymous>:396:30"
+  },
+  {
+    "poemId": 108807,
+    "poetId": 1972,
+    "link": "https://www.aldiwan.net/poem31092.html",
+    "error": "page.evaluate: Error: Status code: 404\n    at eval (eval at evaluate (:370:30), <anonymous>:11:19)\n    at async <anonymous>:396:30"
+  },
+  {
+    "poemId": 111602,
+    "poetId": 1979,
+    "link": "https://www.aldiwan.net/poem71327.html",
+    "error": "page.evaluate: Error: Status code: 404\n    at eval (eval at evaluate (:370:30), <anonymous>:11:19)\n    at async <anonymous>:396:30"
+  },
+  {
+    "poemId": 111613,
+    "poetId": 1979,
+    "link": "https://www.aldiwan.net/poem56770.html",
+    "error": "page.evaluate: Error: Status code: 404\n    at eval (eval at evaluate (:370:30), <anonymous>:11:19)\n    at async <anonymous>:396:30"
+  },
+  {
+    "poemId": 111932,
+    "poetId": 1983,
+    "link": "https://www.aldiwan.net/poem29386.html",
+    "error": "page.evaluate: Error: Status code: 404\n    at eval (eval at evaluate (:370:30), <anonymous>:11:19)\n    at async <anonymous>:396:30"
+  },
+  {
+    "poemId": 111987,
+    "poetId": 1983,
+    "link": "https://www.aldiwan.net/poem29182.html",
+    "error": "page.evaluate: Error: Status code: 404\n    at eval (eval at evaluate (:370:30), <anonymous>:11:19)\n    at async <anonymous>:396:30"
   }
 ]
